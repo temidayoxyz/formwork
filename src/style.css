@@ -4,7 +4,7 @@
   --bg-panel: #1D2023;
   --text: #E8E4DC;
   --text-secondary: #9BA0A3;
-  --text-muted: #818586;
+  --text-muted: #878C8E;
   --accent: #4A7C9B;
   --accent-bright: #6FA3C4;
   --line: #2A2D31;
@@ -142,11 +142,11 @@ ul { list-style: none; }
 }
 
 .primary-nav a.nav-cta {
-  color: var(--bg);
+  color: #fff;
   background: var(--accent);
 }
 
-.primary-nav a.nav-cta:hover { background: var(--accent-bright); }
+.primary-nav a.nav-cta:hover { background: var(--accent-bright); color: var(--bg); }
 
 .menu-btn {
   display: none;
@@ -716,7 +716,7 @@ ul { list-style: none; }
 .btn-submit {
   justify-self: start;
   background: var(--accent);
-  color: var(--bg);
+  color: #fff;
   font-family: var(--mono);
   font-size: 0.75rem;
   letter-spacing: 0.12em;
@@ -726,7 +726,7 @@ ul { list-style: none; }
   transition: background 0.25s var(--ease);
 }
 
-.btn-submit:hover { background: var(--accent-bright); }
+.btn-submit:hover { background: var(--accent-bright); color: var(--bg); }
 
 .form-note { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.25rem; }
 
